@@ -44,7 +44,11 @@
 
 ### [OrbisDesk](https://github.com/jl-casella/OrbisDesk)
 - Experimental Windows compatibility environment for PS4 based on Wine and WoW64
-- Aims to run Windows applications and games on PS4 hardware
+- Runs Windows applications and games on PS4 hardware
+
+### [WinePS4](https://github.com/iHaiDeeZ/WinePS4)
+- Wine 11 compatibility layer for jailbroken PS4 consoles
+- Runs Windows programs and games as a native PS4 app
 
 ### [OneFamily Companion](https://github.com/ChiricoG/OneFamily)
 - Controller Configuration Utility

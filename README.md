@@ -12,15 +12,15 @@ A curated list of ports, recompilations, emulators, applications, plugins, onlin
 | 🕹️ Emulators | 8 |
 | ☁️ Streaming Clients | 3 |
 | 📺 Media Applications | 5 |
-| 📦 Homebrew Applications | 13 |
-| 🖥️ Operating Systems | 2 |
+| 📦 Homebrew Applications | 14 |
+| 🖥️ Operating Systems | 3 |
 | 🔧 System Utilities | 5 |
 | 🧩 GoldHEN Plugins | 8 |
 | 🌐 Online Services | 3 |
 | 🧰 Developer Tools | 7 |
 | 🔓 Core Platform | 4 |
 
-Total Tracked Projects: 62
+Total Tracked Projects: 64
 
 ---
 
