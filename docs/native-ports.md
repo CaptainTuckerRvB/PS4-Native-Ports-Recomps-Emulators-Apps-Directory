@@ -38,6 +38,11 @@
 - FastDL Support and Gyro Support
 - Native Package
 
+### [Need for Speed: Underground 2 PS4](https://github.com/fatzyk/nfsu2ps4)
+- Unofficial native PS4 port of the original Xbox version
+- Static recompilation
+- Requires your own original Xbox NTSC-U game files
+
 ### ~~[Dusklight for PS4](https://github.com/BgbrhrWatchinOVO/dusklight-ps4)~~
 - ~~Native port of The Legend of Zelda: Twilight Princess based on the Dusklight decompilation~~
 - ~~Runs on GoldHEN, with up to 60 FPS on PS4 Pro~~
