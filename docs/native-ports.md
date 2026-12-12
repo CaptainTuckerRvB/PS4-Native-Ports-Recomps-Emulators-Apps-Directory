@@ -43,6 +43,13 @@
 - Static recompilation
 - Requires your own original Xbox NTSC-U game files
 
+### [PSO Plus Recomp](https://github.com/sumadeumas/pso-plus-recomp)
+- Phantasy Star Online Episode I & II Plus
+- GameCube Static Recompilation (built on pso-decomp)
+- Latest Version: v0.1.0 (early release)
+- Widescreen, Free Camera, Aim Mode, PlayStation button prompts
+- Build from your own copy of the game (USA); also runs on Windows
+
 ### ~~[Dusklight for PS4](https://github.com/BgbrhrWatchinOVO/dusklight-ps4)~~
 - ~~Native port of The Legend of Zelda: Twilight Princess based on the Dusklight decompilation~~
 - ~~Runs on GoldHEN, with up to 60 FPS on PS4 Pro~~
